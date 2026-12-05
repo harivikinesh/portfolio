@@ -1,22 +1,84 @@
-// JavaScript File to Control Navigation Bar
-// Constant Declaration for HTML Elements
+const filters = document.querySelector(".project-filters");
+const filterButtons = document.querySelectorAll(".filter");
+const extraFilters = document.querySelectorAll(".extra-filter");
+const projects = document.querySelectorAll(".project-card");
+const showMore = document.querySelector(".show-more");
+const themeToggle = document.querySelector(".theme-toggle");
+const systemTheme = window.matchMedia("(prefers-color-scheme: dark)");
+const priorityCategories = new Set(["architecture", "fpga", "vlsi"]);
 
-// Select elements
-const autoHide = document.querySelector(".autohide");
-const myNavbar = document.querySelector(".navbar-mysetup");
+let selectedCategory = "architecture";
+let expanded = false;
+let savedTheme;
 
-let prevScrollPos = window.scrollY;
+try {
+  savedTheme = localStorage.getItem("portfolio-theme");
+} catch (error) {
+  console.warn("Could not read the saved theme preference.", error);
+}
 
-// Scroll event listener
-window.addEventListener("scroll", () => {
-  const currentScrollPos = window.scrollY;
+function setTheme(theme) {
+  const dark = theme === "dark";
+  document.documentElement.dataset.theme = theme;
+  themeToggle.setAttribute("aria-pressed", String(dark));
+  themeToggle.setAttribute("aria-label", dark ? "Switch to light mode" : "Switch to dark mode");
+  themeToggle.firstElementChild.textContent = dark ? "☀" : "☾";
+}
 
-  if (prevScrollPos > currentScrollPos) {
-    autoHide.style.top = "0px";
-    myNavbar.style.backgroundColor = "#7886C7";
-  } else {
-    autoHide.style.top = `-${autoHide.offsetHeight}px`;
+setTheme(savedTheme === "light" || savedTheme === "dark" ? savedTheme : systemTheme.matches ? "dark" : "light");
+themeToggle.hidden = false;
+
+themeToggle.addEventListener("click", () => {
+  savedTheme = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+  setTheme(savedTheme);
+  try {
+    localStorage.setItem("portfolio-theme", savedTheme);
+  } catch (error) {
+    console.warn("Could not save the theme preference.", error);
   }
-
-  prevScrollPos = currentScrollPos;
 });
+
+systemTheme.addEventListener("change", (event) => {
+  if (savedTheme !== "light" && savedTheme !== "dark") {
+    setTheme(event.matches ? "dark" : "light");
+  }
+});
+
+function updateProjects() {
+  filterButtons.forEach((button) => {
+    const selected = button.dataset.filter === selectedCategory;
+    button.classList.toggle("active", selected);
+    button.setAttribute("aria-pressed", String(selected));
+  });
+
+  extraFilters.forEach((button) => {
+    button.hidden = !expanded;
+  });
+
+  projects.forEach((project) => {
+    const categories = project.dataset.category.split(" ");
+    const inScope = expanded || priorityCategories.has(categories[0]);
+    project.hidden = !inScope || (selectedCategory !== "all" && !categories.includes(selectedCategory));
+  });
+
+  showMore.setAttribute("aria-expanded", String(expanded));
+  showMore.textContent = expanded ? "Show fewer projects ↑" : "Show more projects ↓";
+}
+
+filterButtons.forEach((button) => {
+  button.addEventListener("click", () => {
+    selectedCategory = button.dataset.filter;
+    if (selectedCategory === "all") expanded = true;
+    updateProjects();
+  });
+});
+
+showMore.addEventListener("click", () => {
+  expanded = !expanded;
+  selectedCategory = expanded ? "all" : "architecture";
+  updateProjects();
+});
+
+updateProjects();
+filters.hidden = false;
+showMore.hidden = false;
