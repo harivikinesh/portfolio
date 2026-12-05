@@ -102,16 +102,9 @@ h1 em, h2 em { font-style: normal; color: #6d803d; }
 .featured { grid-column: span 1; }
 .card-top { display: flex; justify-content: space-between; gap: 10px; padding: 22px 23px 0; color: #697064; font-size: 10px; font-weight: 700; letter-spacing: .08em; }
 .card-top span:last-child { white-space: nowrap; }
-.card-art { position: relative; overflow: hidden; display: grid; place-items: center; height: 180px; margin: 20px 20px 0; border-radius: 5px; }
-.art-processor { background: #e3e8d8; background-image: linear-gradient(#ced8c3 1px, transparent 1px), linear-gradient(90deg, #ced8c3 1px, transparent 1px); background-size: 24px 24px; }
-.chip { display: grid; place-items: center; width: 90px; height: 90px; background: #384a35; border: 8px solid #819977; outline: 1px solid #718c67; box-shadow: 0 0 0 10px #e3e8d8, 0 0 0 11px #9cae90; color: #d7edbd; font: 700 14px var(--heading); letter-spacing: .12em; }
-.art-circuit { background: #e7e8df; }
-.circuit-mark { position: relative; width: 120px; height: 90px; border: 1px solid #899884; border-radius: 50%; transform: rotate(-24deg); }
-.circuit-mark span { position: absolute; inset: 12px; border: 1px solid #899884; border-radius: 50%; }
-.circuit-mark span:nth-child(2) { inset: 24px; }
-.circuit-mark span:nth-child(3) { inset: 36px; }
-.circuit-mark span:nth-child(4) { inset: -15px; }
-.art-caption { position: absolute; right: 12px; bottom: 12px; color: #62735d; font-size: 8px; font-weight: 700; letter-spacing: .1em; line-height: 1.5; text-align: right; }
+.card-art { overflow: hidden; height: 180px; margin: 20px 20px 0; border-radius: 5px; background: #fff; }
+.card-art picture, .card-art img { display: block; width: 100%; height: 100%; }
+.card-art img { object-fit: contain; }
 .card-body { display: flex; flex: 1; flex-direction: column; align-items: flex-start; padding: 28px 23px 24px; }
 .project-kind { margin-bottom: 10px; color: #61743d; font-size: 10px; font-weight: 700; letter-spacing: .1em; }
 .card-body h3 { margin-bottom: 12px; font-size: 21px; line-height: 1.25; letter-spacing: -.045em; }
