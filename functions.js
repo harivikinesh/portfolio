@@ -4,12 +4,34 @@ const extraFilters = document.querySelectorAll(".extra-filter");
 const projects = document.querySelectorAll(".project-card");
 const showMore = document.querySelector(".show-more");
 const themeToggle = document.querySelector(".theme-toggle");
+const siteHeader = document.querySelector(".site-header");
 const systemTheme = window.matchMedia("(prefers-color-scheme: dark)");
 const priorityCategories = new Set(["architecture", "fpga", "vlsi"]);
 
+let lastScrollPosition = Math.max(window.scrollY, 0);
 let selectedCategory = "architecture";
 let expanded = false;
 let savedTheme;
+
+window.addEventListener("scroll", () => {
+  const currentPosition = Math.max(window.scrollY, 0);
+  if (currentPosition <= 80) {
+    siteHeader.classList.remove("is-hidden");
+    lastScrollPosition = currentPosition;
+    return;
+  }
+  if (Math.abs(currentPosition - lastScrollPosition) < 8) return;
+
+  const keyboardFocus = siteHeader.contains(document.activeElement) &&
+    document.activeElement.matches(":focus-visible");
+  siteHeader.classList.toggle("is-hidden", currentPosition > lastScrollPosition && !keyboardFocus);
+  lastScrollPosition = currentPosition;
+}, { passive: true });
+
+siteHeader.addEventListener("focusin", () => {
+  siteHeader.classList.remove("is-hidden");
+  lastScrollPosition = Math.max(window.scrollY, 0);
+});
 
 try {
   savedTheme = localStorage.getItem("portfolio-theme");
