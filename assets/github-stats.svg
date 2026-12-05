@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="380" viewBox="0 0 650 380" role="img" aria-labelledby="title description">
+  <title id="title">GitHub statistics for harivikinesh, 2026</title>
+  <desc id="description">492 contributions, 488 GitHub-recorded commits, 258 organization commits, 0 pull requests and 0 issues in 2026; current streak 1 day; 27 stars, 16 public repositories and 14 followers.</desc>
+  <rect x="1" y="1" width="648" height="378" rx="14" fill="#22272e" stroke="#444c56"/>
+  <text x="26" y="39" fill="#6cb6ff" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1">GITHUB ACTIVITY · 2026</text>
+  <text x="26" y="69" fill="#cdd9e5" font-family="Arial, sans-serif" font-size="18" font-weight="700">harivikinesh</text>
+  <g fill="#cdd9e5" font-family="Arial, sans-serif" font-size="25" font-weight="700">
+    <text x="26" y="110">492</text><text x="236" y="110">488</text><text x="446" y="110">258</text>
+    <text x="26" y="183">0</text><text x="236" y="183">0</text><text x="446" y="183">1 day</text>
+    <text x="26" y="256">27</text><text x="236" y="256">16</text><text x="446" y="256">14</text>
+  </g>
+  <g fill="#adbac7" font-family="Arial, sans-serif" font-size="12">
+    <text x="26" y="130">Contributions this year</text><text x="236" y="130">Commits this year</text><text x="446" y="130">Organization commits*</text>
+    <text x="26" y="203">Pull requests this year</text><text x="236" y="203">Issues this year</text><text x="446" y="203">Current streak</text>
+    <text x="26" y="276">Stars on public repos</text><text x="236" y="276">Public repositories</text><text x="446" y="276">Followers</text>
+  </g>
+  <line x1="26" y1="300" x2="624" y2="300" stroke="#444c56"/>
+  <text x="26" y="325" fill="#adbac7" font-family="Arial, sans-serif" font-size="12">* MTech-EE-25-28 · accessible default branches</text>
+  <text x="26" y="349" fill="#adbac7" font-family="Arial, sans-serif" font-size="11">Updated 2026-12-05 UTC · Private activity shown as totals only</text>
+</svg>

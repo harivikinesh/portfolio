@@ -24,11 +24,8 @@ I have completed my under graduation in the Department of Mechatronics Engineeri
   <img src="https://github.com/devicons/devicon/blob/master/icons/arduino/arduino-original.svg" title="Arduino" alt="arduino" width="40" height="40"/>&nbsp;
   <img src="https://www.nettimelogic.com/resources/FpgaServices.png" title="Verilog HDL" alt="Verilog HDL" width="40" height="40"/>&nbsp;
   <img src="https://blogs.autodesk.com/presse-center-deutschland/wp-content/uploads/sites/93/2016/08/Autodesk-logo-e1468255451527.png" title="CAD Modeling" alt="CAD modeling" width="40" height="40"/>&nbsp;
-  <img src="https://www.megaleechers.com/storage/SketchUp-Pro-Icon.png" title="SketchUp" alt="sketchup" width="40" height="40"/>
 </div>
 
-## 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=harivikinesh&theme=default&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=harivikinesh&theme=default&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=harivikinesh&theme=default&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+## 📊 GitHub Stats
 
+![Current-year GitHub activity, including organization commits](assets/github-stats.svg)
