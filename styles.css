@@ -22,6 +22,8 @@ body::after { content: ""; position: fixed; inset: -5%; z-index: -1; pointer-eve
 @keyframes ambient-drift { from { transform: translate(-8%, -5%) scale(.94); } to { transform: translate(8%, 5%) scale(1.06); } }
 @keyframes particle-drift { from { transform: translate3d(-1.5%, 2%, 0); opacity: .55; } to { transform: translate3d(2%, -2%, 0); opacity: 1; } }
 img { display: block; max-width: 100%; }
+.symbol-defs { position: absolute; width: 0; height: 0; overflow: hidden; }
+.symbol { display: inline-block; width: 1em; height: 1em; vertical-align: -.125em; }
 a { color: inherit; text-decoration: none; }
 button { font: inherit; }
 button, a { -webkit-tap-highlight-color: transparent; }

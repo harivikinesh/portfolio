@@ -15,6 +15,14 @@
     <script src="functions.js" defer></script>
 </head>
 <body>
+    <svg class="symbol-defs" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+        <symbol id="symbol-arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M7 5h12v12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></symbol>
+        <symbol id="symbol-asterisk" viewBox="0 0 24 24"><path d="M12 3v18M3 12h18M5.64 5.64l12.72 12.72M18.36 5.64 5.64 18.36" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path></symbol>
+        <symbol id="symbol-down" viewBox="0 0 24 24"><path d="M12 4v16M6 14l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></symbol>
+        <symbol id="symbol-up" viewBox="0 0 24 24"><path d="M12 20V4M6 10l6-6 6 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></symbol>
+        <symbol id="symbol-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"></path></symbol>
+        <symbol id="symbol-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.5"></circle><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path></symbol>
+    </svg>
     <a class="skip-link" href="#main">Skip to content</a>
 
     <header class="site-header">
@@ -26,8 +34,8 @@
             <div class="island-links">
                 <a href="#about">About</a>
                 <a href="#projects-section">Projects</a>
-                <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" hidden><span aria-hidden="true">☾</span></button>
-                <a class="island-contact" href="#contact-section">Contact <span aria-hidden="true">↗</span></a>
+                <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" hidden><span aria-hidden="true"><svg class="symbol"><use href="#symbol-moon"></use></svg></span></button>
+                <a class="island-contact" href="#contact-section">Contact <span aria-hidden="true"><svg class="symbol"><use href="#symbol-arrow"></use></svg></span></a>
             </div>
         </nav>
     </header>
@@ -39,8 +47,8 @@
                 <h1>From logic gates<br>to <em>big ideas.</em></h1>
                 <p class="hero-intro">Hi, I'm Hari Vikinesh. I explore how thoughtful design turns simple building blocks into the systems that power our world.</p>
                 <div class="hero-actions">
-                    <a class="button button-dark" href="#projects-section">Explore my work <span aria-hidden="true">↗</span></a>
-                    <a class="text-link" href="#about">A little about me <span aria-hidden="true">↓</span></a>
+                    <a class="button button-dark" href="#projects-section">Explore my work <span aria-hidden="true"><svg class="symbol"><use href="#symbol-arrow"></use></svg></span></a>
+                    <a class="text-link" href="#about">A little about me <span aria-hidden="true"><svg class="symbol"><use href="#symbol-down"></use></svg></span></a>
                 </div>
                 <div class="hero-note"><span>BASED AT</span><strong>IIT Bombay, India</strong></div>
             </div>
@@ -51,12 +59,12 @@
                     <img src="assets/hari.png" alt="Hari Vikinesh">
                     <span class="portrait-index" aria-hidden="true"> </span>
                 </div>
-                <p class="visual-caption"><span>A LITTLE BIT ABOUT ME</span><span>↓ SCROLL TO EXPLORE</span></p>
+                <p class="visual-caption"><span>A LITTLE BIT ABOUT ME</span><span>SCROLL TO EXPLORE <svg class="symbol"><use href="#symbol-down"></use></svg></span></p>
             </div>
         </section>
 
         <div class="ticker" aria-label="Areas of interest">
-            <div class="ticker-inner"><span>COMPUTER ARCHITECTURE</span><i>✳</i><span>EMBEDDED SYSTEMS / FPGA</span><i>✳</i><span>VLSI DESIGN</span><i>✳</i><span>VERIFICATION</span><i>✳</i><span>ROBOTICS</span><i>✳</i></div>
+            <div class="ticker-inner"><span>COMPUTER ARCHITECTURE</span><i aria-hidden="true"><svg class="symbol"><use href="#symbol-asterisk"></use></svg></i><span>EMBEDDED SYSTEMS / FPGA</span><i aria-hidden="true"><svg class="symbol"><use href="#symbol-asterisk"></use></svg></i><span>VLSI DESIGN</span><i aria-hidden="true"><svg class="symbol"><use href="#symbol-asterisk"></use></svg></i><span>VERIFICATION</span><i aria-hidden="true"><svg class="symbol"><use href="#symbol-asterisk"></use></svg></i><span>ROBOTICS</span><i aria-hidden="true"><svg class="symbol"><use href="#symbol-asterisk"></use></svg></i></div>
         </div>
 
         <section class="about section container" id="about">
@@ -81,10 +89,10 @@
                     <p>From transistors to robots, I like understanding how the pieces fit together.</p>
                 </div>
                 <div class="expertise-grid">
-                    <article><span class="expertise-number">01</span><h3>Computer architecture</h3><p>Processors, pipelines, memory systems, and the ideas that make computing work.</p><span class="expertise-arrow" aria-hidden="true">↗</span></article>
-                    <article><span class="expertise-number">02</span><h3>Embedded systems &amp; FPGA</h3><p>Embedded systems, hardware prototyping, and bringing digital designs to life on FPGA.</p><span class="expertise-arrow" aria-hidden="true">↗</span></article>
-                    <article><span class="expertise-number">03</span><h3>VLSI design</h3><p>Digital and analog circuits, standard cells, RTL design, and the path from logic to layout.</p><span class="expertise-arrow" aria-hidden="true">↗</span></article>
-                    <article><span class="expertise-number">04</span><h3>Testing, verification &amp; CAD</h3><p>Simulation, testbenches, and tools for exploring and verifying digital designs.</p><span class="expertise-arrow" aria-hidden="true">↗</span></article>
+                    <article><span class="expertise-number">01</span><h3>Computer architecture</h3><p>Processors, pipelines, memory systems, and the ideas that make computing work.</p><span class="expertise-arrow" aria-hidden="true"><svg class="symbol"><use href="#symbol-arrow"></use></svg></span></article>
+                    <article><span class="expertise-number">02</span><h3>Embedded systems &amp; FPGA</h3><p>Embedded systems, hardware prototyping, and bringing digital designs to life on FPGA.</p><span class="expertise-arrow" aria-hidden="true"><svg class="symbol"><use href="#symbol-arrow"></use></svg></span></article>
+                    <article><span class="expertise-number">03</span><h3>VLSI design</h3><p>Digital and analog circuits, standard cells, RTL design, and the path from logic to layout.</p><span class="expertise-arrow" aria-hidden="true"><svg class="symbol"><use href="#symbol-arrow"></use></svg></span></article>
+                    <article><span class="expertise-number">04</span><h3>Testing, verification &amp; CAD</h3><p>Simulation, testbenches, and tools for exploring and verifying digital designs.</p><span class="expertise-arrow" aria-hidden="true"><svg class="symbol"><use href="#symbol-arrow"></use></svg></span></article>
                 </div>
             </div>
         </section>
@@ -106,52 +114,52 @@
                 <article class="project-card featured" data-category="architecture">
                     <div class="card-top"><span>COMPUTER ARCHITECTURE</span><span>01 /</span></div>
                     <div class="card-art"><img src="assets/processor.png" alt="Superscalar processor architecture diagram" loading="lazy" decoding="async"></div>
-                    <div class="card-body"><p class="project-kind">COURSEWORK · EE739</p><h3>Building processors, from RISC to superscalar</h3><p>A six-stage pipelined IITB-RISC processor and a two-way superscalar follow-up with reservation stations and a reorder buffer.</p><div class="tags"><span>VHDL</span><span>CPU design</span><span>Simulation</span></div><a class="card-link" href="https://github.com/MTech-EE-25-28/ee739" target="_blank" rel="noopener noreferrer">View coursework <span aria-hidden="true">↗</span></a></div>
+                    <div class="card-body"><p class="project-kind">COURSEWORK · EE739</p><h3>Building processors, from RISC to superscalar</h3><p>A six-stage pipelined IITB-RISC processor and a two-way superscalar follow-up with reservation stations and a reorder buffer.</p><div class="tags"><span>VHDL</span><span>CPU design</span><span>Simulation</span></div><a class="card-link" href="https://github.com/MTech-EE-25-28/ee739" target="_blank" rel="noopener noreferrer">View coursework <span aria-hidden="true"><svg class="symbol"><use href="#symbol-arrow"></use></svg></span></a></div>
                 </article>
                 <article class="project-card" data-category="architecture">
                     <div class="card-top"><span>COMPUTER ARCHITECTURE</span><span>02 /</span></div>
                     <div class="card-art"><img src="assets/arm7.png" alt="ARM CPU connection diagram" loading="lazy" decoding="async"></div>
-                    <div class="card-body"><p class="project-kind">COURSEWORK · EE721</p><h3>ARM CPU implementation</h3><p>A simple processor implementation based on a subset of the ARMv7 instruction set.</p><div class="tags"><span>ARMv7</span><span>HDL</span><span>CPU design</span></div><a class="card-link" href="https://github.com/MTech-EE-25-28/ee721/tree/main/arm_cpu" target="_blank" rel="noopener noreferrer">View project <span aria-hidden="true">↗</span></a></div>
+                    <div class="card-body"><p class="project-kind">COURSEWORK · EE721</p><h3>ARM CPU implementation</h3><p>A simple processor implementation based on a subset of the ARMv7 instruction set.</p><div class="tags"><span>ARMv7</span><span>HDL</span><span>CPU design</span></div><a class="card-link" href="https://github.com/MTech-EE-25-28/ee721/tree/main/arm_cpu" target="_blank" rel="noopener noreferrer">View project <span aria-hidden="true"><svg class="symbol"><use href="#symbol-arrow"></use></svg></span></a></div>
                 </article>
                 <article class="project-card" data-category="architecture">
                     <div class="card-top"><span>COMPUTER ARCHITECTURE</span><span>03 /</span></div>
                     <div class="card-art"><img src="assets/gem5.png" alt="gem5 architecture exploration" loading="lazy" decoding="async"></div>
-                    <div class="card-body"><p class="project-kind">COURSEWORK · EE748</p><h3>Architecture exploration with gem5</h3><p>Course assignments and simulation workflows exploring advanced computer architecture with gem5.</p><div class="tags"><span>gem5</span><span>Simulation</span><span>Architecture</span></div><div class="card-links"><a class="card-link" href="https://github.com/MTech-EE-25-28/ee748" target="_blank" rel="noopener noreferrer">Coursework ↗</a><a class="card-link" href="https://github.com/harivikinesh/EE_748_2026_1_GEM5" target="_blank" rel="noopener noreferrer">gem5 repository ↗</a></div></div>
+                    <div class="card-body"><p class="project-kind">COURSEWORK · EE748</p><h3>Architecture exploration with gem5</h3><p>Course assignments and simulation workflows exploring advanced computer architecture with gem5.</p><div class="tags"><span>gem5</span><span>Simulation</span><span>Architecture</span></div><div class="card-links"><a class="card-link" href="https://github.com/MTech-EE-25-28/ee748" target="_blank" rel="noopener noreferrer">Coursework <span aria-hidden="true"><svg class="symbol"><use href="#symbol-arrow"></use></svg></span></a><a class="card-link" href="https://github.com/harivikinesh/EE_748_2026_1_GEM5" target="_blank" rel="noopener noreferrer">gem5 repository <span aria-hidden="true"><svg class="symbol"><use href="#symbol-arrow"></use></svg></span></a></div></div>
                 </article>
                 <article class="project-card" data-category="architecture fpga">
                     <div class="card-top"><span>COMPUTER ARCHITECTURE · FPGA</span><span>04 /</span></div>
                     <div class="card-art"><img src="assets/riscv_cpu.png" alt="RISC-V CPU project" loading="lazy" decoding="async"></div>
-                    <div class="card-body"><p class="project-kind">PERSONAL PROJECT</p><h3>RISC-V CPU</h3><p>A pipelined RV32I processor built from scratch, exploring the fundamentals of processor design.</p><div class="tags"><span>RISC-V</span><span>RTL</span><span>FPGA</span></div><a class="card-link" href="https://github.com/harivikinesh/riscv_cpu" target="_blank" rel="noopener noreferrer">View project <span aria-hidden="true">↗</span></a></div>
+                    <div class="card-body"><p class="project-kind">PERSONAL PROJECT</p><h3>RISC-V CPU</h3><p>A pipelined RV32I processor built from scratch, exploring the fundamentals of processor design.</p><div class="tags"><span>RISC-V</span><span>RTL</span><span>FPGA</span></div><a class="card-link" href="https://github.com/harivikinesh/riscv_cpu" target="_blank" rel="noopener noreferrer">View project <span aria-hidden="true"><svg class="symbol"><use href="#symbol-arrow"></use></svg></span></a></div>
                 </article>
                 <article class="project-card" data-category="architecture">
                     <div class="card-top"><span>COMPUTER ARCHITECTURE</span><span>05 /</span></div>
                     <div class="card-art"><img src="assets/memory_subsystems.png" alt="Memory subsystem research" loading="lazy" decoding="async"></div>
-                    <div class="card-body"><p class="project-kind">SEMINAR · EE694</p><h3>Memory systems research</h3><p>A study of the memory subsystem from an architectural perspective, with write-ups of research papers.</p><div class="tags"><span>Memory</span><span>Research</span></div><a class="card-link" href="https://github.com/MTech-EE-25-28/ee694" target="_blank" rel="noopener noreferrer">View research <span aria-hidden="true">↗</span></a></div>
+                    <div class="card-body"><p class="project-kind">SEMINAR · EE694</p><h3>Memory systems research</h3><p>A study of the memory subsystem from an architectural perspective, with write-ups of research papers.</p><div class="tags"><span>Memory</span><span>Research</span></div><a class="card-link" href="https://github.com/MTech-EE-25-28/ee694" target="_blank" rel="noopener noreferrer">View research <span aria-hidden="true"><svg class="symbol"><use href="#symbol-arrow"></use></svg></span></a></div>
                 </article>
                 <article class="project-card" data-category="fpga architecture">
                     <div class="card-top"><span>FPGA · COMPUTER ARCHITECTURE</span><span>06 /</span></div>
                     <div class="card-art"><img src="assets/riscv_soc.png" alt="RISC-V system-on-chip design" loading="lazy" decoding="async"></div>
-                    <div class="card-body"><p class="project-kind">COURSEWORK · EE705</p><h3>Mini RISC-V SoC &amp; accelerator</h3><p>A VLSI design lab project exploring a mini RISC-V system-on-chip with a hardware accelerator.</p><div class="tags"><span>RISC-V</span><span>Verilog</span><span>Pynq-Z2</span></div><a class="card-link" href="https://github.com/harivikinesh/riscv_soc_hw" target="_blank" rel="noopener noreferrer">View project <span aria-hidden="true">↗</span></a></div>
+                    <div class="card-body"><p class="project-kind">COURSEWORK · EE705</p><h3>Mini RISC-V SoC &amp; accelerator</h3><p>A VLSI design lab project exploring a mini RISC-V system-on-chip with a hardware accelerator.</p><div class="tags"><span>RISC-V</span><span>Verilog</span><span>Pynq-Z2</span></div><a class="card-link" href="https://github.com/harivikinesh/riscv_soc_hw" target="_blank" rel="noopener noreferrer">View project <span aria-hidden="true"><svg class="symbol"><use href="#symbol-arrow"></use></svg></span></a></div>
                 </article>
                 <article class="project-card" data-category="fpga">
                     <div class="card-top"><span>FPGA</span><span>07 /</span></div>
                     <div class="card-art"><img src="assets/building_blocks.png" alt="FPGA digital building blocks diagram" loading="lazy" decoding="async"></div>
-                    <div class="card-body"><p class="project-kind">COURSEWORK · EE705</p><h3>Digital building blocks</h3><p>Adder architectures, a barrel shifter, Dadda multiplier, and an AXI4-Lite to BRAM interface for FPGA lab work.</p><div class="tags"><span>Verilog</span><span>AXI</span><span>FPGA</span></div><a class="card-link" href="https://github.com/MTech-EE-25-28/ee705" target="_blank" rel="noopener noreferrer">View coursework <span aria-hidden="true">↗</span></a></div>
+                    <div class="card-body"><p class="project-kind">COURSEWORK · EE705</p><h3>Digital building blocks</h3><p>Adder architectures, a barrel shifter, Dadda multiplier, and an AXI4-Lite to BRAM interface for FPGA lab work.</p><div class="tags"><span>Verilog</span><span>AXI</span><span>FPGA</span></div><a class="card-link" href="https://github.com/MTech-EE-25-28/ee705" target="_blank" rel="noopener noreferrer">View coursework <span aria-hidden="true"><svg class="symbol"><use href="#symbol-arrow"></use></svg></span></a></div>
                 </article>
                 <article class="project-card" data-category="fpga other">
                     <div class="card-top"><span>FPGA · ROBOTICS</span><span>08 /</span></div>
                     <div class="card-art"><img src="assets/fpga_balancing.png" alt="Balancing robot control diagram" loading="lazy" decoding="async"></div>
-                    <div class="card-body"><p class="project-kind">ROBOTICS PROJECT</p><h3>FPGA balancing bot</h3><p>Exploring reconfigurable hardware through a self-balancing robot.</p><div class="tags"><span>FPGA</span><span>Robotics</span></div><a class="card-link" href="https://github.com/harivikinesh/sbr_fpga.git" target="_blank" rel="noopener noreferrer">View project <span aria-hidden="true">↗</span></a></div>
+                    <div class="card-body"><p class="project-kind">ROBOTICS PROJECT</p><h3>FPGA balancing bot</h3><p>Exploring reconfigurable hardware through a self-balancing robot.</p><div class="tags"><span>FPGA</span><span>Robotics</span></div><a class="card-link" href="https://github.com/harivikinesh/sbr_fpga.git" target="_blank" rel="noopener noreferrer">View project <span aria-hidden="true"><svg class="symbol"><use href="#symbol-arrow"></use></svg></span></a></div>
                 </article>
                 <article class="project-card" data-category="fpga other">
                     <div class="card-top"><span>FPGA · ROBOTICS</span><span>09 /</span></div>
                     <div class="card-art"><img src="assets/soil_monitoring_bot.png" alt="Soil monitoring robot" loading="lazy" decoding="async"></div>
-                    <div class="card-body"><p class="project-kind">E-YANTRA · IIT BOMBAY</p><h3>Soil monitoring bot</h3><p>An FPGA-based robot built to address problems in abstracted agricultural fields.</p><div class="tags"><span>FPGA</span><span>Robotics</span></div><a class="card-link" href="https://drive.google.com/file/d/1Po2BMhTjYZil_g8P_U3q9H2Omj4dSRea/view?usp=sharing" target="_blank" rel="noopener noreferrer">View project <span aria-hidden="true">↗</span></a></div>
+                    <div class="card-body"><p class="project-kind">E-YANTRA · IIT BOMBAY</p><h3>Soil monitoring bot</h3><p>An FPGA-based robot built to address problems in abstracted agricultural fields.</p><div class="tags"><span>FPGA</span><span>Robotics</span></div><a class="card-link" href="https://drive.google.com/file/d/1Po2BMhTjYZil_g8P_U3q9H2Omj4dSRea/view?usp=sharing" target="_blank" rel="noopener noreferrer">View project <span aria-hidden="true"><svg class="symbol"><use href="#symbol-arrow"></use></svg></span></a></div>
                 </article>
                 <article class="project-card" data-category="fpga">
                     <div class="card-top"><span>EMBEDDED SYSTEMS</span><span>10 /</span></div>
                     <div class="card-art"><img src="assets/embedded_systems.png" alt="Embedded systems lab project" loading="lazy" decoding="async"></div>
-                    <div class="card-body"><p class="project-kind">COURSEWORK · EE712</p><h3>Embedded systems lab</h3><p>Collaborative embedded systems assignments and lab experiments using the TIVA-C platform.</p><div class="tags"><span>Embedded</span><span>TIVA-C</span></div><a class="card-link" href="https://github.com/MTech-EE-25-28/ee712" target="_blank" rel="noopener noreferrer">View coursework <span aria-hidden="true">↗</span></a></div>
+                    <div class="card-body"><p class="project-kind">COURSEWORK · EE712</p><h3>Embedded systems lab</h3><p>Collaborative embedded systems assignments and lab experiments using the TIVA-C platform.</p><div class="tags"><span>Embedded</span><span>TIVA-C</span></div><a class="card-link" href="https://github.com/MTech-EE-25-28/ee712" target="_blank" rel="noopener noreferrer">View coursework <span aria-hidden="true"><svg class="symbol"><use href="#symbol-arrow"></use></svg></span></a></div>
                 </article>
                 <article class="project-card featured" data-category="vlsi">
                     <div class="card-top"><span>VLSI DESIGN</span><span>11 /</span></div>
@@ -171,62 +179,62 @@
                 <article class="project-card" data-category="verification">
                     <div class="card-top"><span>TESTING / VERIFICATION / CAD</span><span>14 /</span></div>
                     <div class="card-art"><img src="assets/equivalence_checking.png" alt="Logic equivalence checking" loading="lazy" decoding="async"></div>
-                    <div class="card-body"><p class="project-kind">COURSEWORK · EE677</p><h3>Logic simulation &amp; equivalence checking</h3><p>Python tools for simulating combinational Verilog netlists and checking circuit equivalence using test vectors.</p><div class="tags"><span>Python</span><span>Verilog</span><span>CAD</span></div><div class="card-links"><a class="card-link" href="https://github.com/MTech-EE-25-28/ee677/tree/main/a1_logic_simulator" target="_blank" rel="noopener noreferrer">Logic simulator ↗</a><a class="card-link" href="https://github.com/MTech-EE-25-28/ee677/tree/main/a4_equivalence_checker" target="_blank" rel="noopener noreferrer">Equivalence checker ↗</a></div></div>
+                    <div class="card-body"><p class="project-kind">COURSEWORK · EE677</p><h3>Logic simulation &amp; equivalence checking</h3><p>Python tools for simulating combinational Verilog netlists and checking circuit equivalence using test vectors.</p><div class="tags"><span>Python</span><span>Verilog</span><span>CAD</span></div><div class="card-links"><a class="card-link" href="https://github.com/MTech-EE-25-28/ee677/tree/main/a1_logic_simulator" target="_blank" rel="noopener noreferrer">Logic simulator <span aria-hidden="true"><svg class="symbol"><use href="#symbol-arrow"></use></svg></span></a><a class="card-link" href="https://github.com/MTech-EE-25-28/ee677/tree/main/a4_equivalence_checker" target="_blank" rel="noopener noreferrer">Equivalence checker <span aria-hidden="true"><svg class="symbol"><use href="#symbol-arrow"></use></svg></span></a></div></div>
                 </article>
                 <article class="project-card" data-category="verification">
                     <div class="card-top"><span>TESTING / VERIFICATION / CAD</span><span>15 /</span></div>
                     <div class="card-art"><img src="assets/espresso.png" alt="Espresso logic minimizer" loading="lazy" decoding="async"></div>
-                    <div class="card-body"><p class="project-kind">COURSEWORK · EE677</p><h3>Espresso logic minimizer</h3><p>A two-level Boolean logic minimizer using the Espresso algorithm, with support for don't-care conditions.</p><div class="tags"><span>Python</span><span>Boolean logic</span><span>CAD</span></div><a class="card-link" href="https://github.com/MTech-EE-25-28/ee677/tree/main/a2_espresso_synthesizer" target="_blank" rel="noopener noreferrer">View project <span aria-hidden="true">↗</span></a></div>
+                    <div class="card-body"><p class="project-kind">COURSEWORK · EE677</p><h3>Espresso logic minimizer</h3><p>A two-level Boolean logic minimizer using the Espresso algorithm, with support for don't-care conditions.</p><div class="tags"><span>Python</span><span>Boolean logic</span><span>CAD</span></div><a class="card-link" href="https://github.com/MTech-EE-25-28/ee677/tree/main/a2_espresso_synthesizer" target="_blank" rel="noopener noreferrer">View project <span aria-hidden="true"><svg class="symbol"><use href="#symbol-arrow"></use></svg></span></a></div>
                 </article>
                 <article class="project-card" data-category="verification">
                     <div class="card-top"><span>TESTING / VERIFICATION / CAD</span><span>16 /</span></div>
                     <div class="card-art"><img src="assets/fault_testing.png" alt="Fault testing circuit" loading="lazy" decoding="async"></div>
-                    <div class="card-body"><p class="project-kind">COURSEWORK · EE709</p><h3>SAT-based fault testing</h3><p>Exploring stuck-at fault detection on the ISCAS'85 C17 benchmark using a SAT formulation.</p><div class="tags"><span>Testing</span><span>SAT</span><span>MiniSat</span></div><a class="card-link" href="https://github.com/MTech-EE-25-28/ee709/tree/main/a2_testing" target="_blank" rel="noopener noreferrer">View project <span aria-hidden="true">↗</span></a></div>
+                    <div class="card-body"><p class="project-kind">COURSEWORK · EE709</p><h3>SAT-based fault testing</h3><p>Exploring stuck-at fault detection on the ISCAS'85 C17 benchmark using a SAT formulation.</p><div class="tags"><span>Testing</span><span>SAT</span><span>MiniSat</span></div><a class="card-link" href="https://github.com/MTech-EE-25-28/ee709/tree/main/a2_testing" target="_blank" rel="noopener noreferrer">View project <span aria-hidden="true"><svg class="symbol"><use href="#symbol-arrow"></use></svg></span></a></div>
                 </article>
                 <article class="project-card" data-category="other">
                     <div class="card-top"><span>ROBOTICS</span><span>17 /</span></div>
                     <div class="card-art"><picture><source srcset="assets/ros2-still.png" media="(prefers-reduced-motion: reduce)"><img src="assets/ros2.gif" alt="ROS 2 robot simulation" loading="lazy" decoding="async"></picture></div>
-                    <div class="card-body"><p class="project-kind">ROS · SIMULATION</p><h3>ROS 2 robot packages</h3><p>Robot models and beginner-friendly packages for simulation and exploration with ROS 2.</p><div class="tags"><span>ROS 2</span><span>Simulation</span></div><div class="card-links"><a class="card-link" href="https://github.com/harivikinesh/ros2_sbr.git" target="_blank" rel="noopener noreferrer">SBR ↗</a><a class="card-link" href="https://github.com/harivikinesh/ros2_hdr.git" target="_blank" rel="noopener noreferrer">HDR ↗</a></div></div>
+                    <div class="card-body"><p class="project-kind">ROS · SIMULATION</p><h3>ROS 2 robot packages</h3><p>Robot models and beginner-friendly packages for simulation and exploration with ROS 2.</p><div class="tags"><span>ROS 2</span><span>Simulation</span></div><div class="card-links"><a class="card-link" href="https://github.com/harivikinesh/ros2_sbr.git" target="_blank" rel="noopener noreferrer">SBR <span aria-hidden="true"><svg class="symbol"><use href="#symbol-arrow"></use></svg></span></a><a class="card-link" href="https://github.com/harivikinesh/ros2_hdr.git" target="_blank" rel="noopener noreferrer">HDR <span aria-hidden="true"><svg class="symbol"><use href="#symbol-arrow"></use></svg></span></a></div></div>
                 </article>
                 <article class="project-card" data-category="other">
                     <div class="card-top"><span>ROBOTICS</span><span>18 /</span></div>
                     <div class="card-art"><img src="assets/vargi_bot.png" alt="Vargi Bot warehouse project" loading="lazy" decoding="async"></div>
-                    <div class="card-body"><p class="project-kind">E-YANTRA · IIT BOMBAY</p><h3>Vargi Bot</h3><p>A smart warehouse system using UR5 robotic manipulators and ROS.</p><div class="tags"><span>ROS</span><span>Automation</span></div><a class="card-link" href="https://youtu.be/aRYPRQHPc9E" target="_blank" rel="noopener noreferrer">Watch project <span aria-hidden="true">↗</span></a></div>
+                    <div class="card-body"><p class="project-kind">E-YANTRA · IIT BOMBAY</p><h3>Vargi Bot</h3><p>A smart warehouse system using UR5 robotic manipulators and ROS.</p><div class="tags"><span>ROS</span><span>Automation</span></div><a class="card-link" href="https://youtu.be/aRYPRQHPc9E" target="_blank" rel="noopener noreferrer">Watch project <span aria-hidden="true"><svg class="symbol"><use href="#symbol-arrow"></use></svg></span></a></div>
                 </article>
                 <article class="project-card" data-category="other">
                     <div class="card-top"><span>ROBOTICS</span><span>19 /</span></div>
                     <div class="card-art"><img src="assets/warehouse_robots.png" alt="Warehouse robots project" loading="lazy" decoding="async"></div>
-                    <div class="card-body"><p class="project-kind">FLIPKART GRID 3.0</p><h3>Warehouse robots</h3><p>Swarm robots designed to pick and place packages in warehouse bins.</p><div class="tags"><span>Robotics</span><span>Swarm</span></div><a class="card-link" href="https://github.com/harivikinesh/The-Eagle-Eye.git" target="_blank" rel="noopener noreferrer">View project <span aria-hidden="true">↗</span></a></div>
+                    <div class="card-body"><p class="project-kind">FLIPKART GRID 3.0</p><h3>Warehouse robots</h3><p>Swarm robots designed to pick and place packages in warehouse bins.</p><div class="tags"><span>Robotics</span><span>Swarm</span></div><a class="card-link" href="https://github.com/harivikinesh/The-Eagle-Eye.git" target="_blank" rel="noopener noreferrer">View project <span aria-hidden="true"><svg class="symbol"><use href="#symbol-arrow"></use></svg></span></a></div>
                 </article>
                 <article class="project-card" data-category="other">
                     <div class="card-top"><span>MECHANICAL CAD</span><span>20 /</span></div>
                     <div class="card-art"><img src="assets/robot_models.png" alt="Robot CAD models" loading="lazy" decoding="async"></div>
-                    <div class="card-body"><p class="project-kind">ROBOT DESIGN</p><h3>Robot models</h3><p>Mechanical designs for robots, built for simulation and physical prototyping.</p><div class="tags"><span>Fusion 360</span><span>CAD</span></div><div class="card-links"><a class="card-link" href="https://a360.co/42B0fpA" target="_blank" rel="noopener noreferrer">BD Bot ↗</a><a class="card-link" href="https://a360.co/3T6COQF" target="_blank" rel="noopener noreferrer">Drone ↗</a><a class="card-link" href="https://a360.co/3z0jKKJ" target="_blank" rel="noopener noreferrer">SM Bot ↗</a><a class="card-link" href="https://a360.co/3lABfOQ" target="_blank" rel="noopener noreferrer">HDR ↗</a></div></div>
+                    <div class="card-body"><p class="project-kind">ROBOT DESIGN</p><h3>Robot models</h3><p>Mechanical designs for robots, built for simulation and physical prototyping.</p><div class="tags"><span>Fusion 360</span><span>CAD</span></div><div class="card-links"><a class="card-link" href="https://a360.co/42B0fpA" target="_blank" rel="noopener noreferrer">BD Bot <span aria-hidden="true"><svg class="symbol"><use href="#symbol-arrow"></use></svg></span></a><a class="card-link" href="https://a360.co/3T6COQF" target="_blank" rel="noopener noreferrer">Drone <span aria-hidden="true"><svg class="symbol"><use href="#symbol-arrow"></use></svg></span></a><a class="card-link" href="https://a360.co/3z0jKKJ" target="_blank" rel="noopener noreferrer">SM Bot <span aria-hidden="true"><svg class="symbol"><use href="#symbol-arrow"></use></svg></span></a><a class="card-link" href="https://a360.co/3lABfOQ" target="_blank" rel="noopener noreferrer">HDR <span aria-hidden="true"><svg class="symbol"><use href="#symbol-arrow"></use></svg></span></a></div></div>
                 </article>
                 <article class="project-card" data-category="other">
                     <div class="card-top"><span>SOFTWARE</span><span>21 /</span></div>
                     <div class="card-art"><img src="assets/fpga_theme_app.png" alt="FPGA theme desktop app" loading="lazy" decoding="async"></div>
-                    <div class="card-body"><p class="project-kind">DESKTOP APP</p><h3>FPGA theme app</h3><p>A desktop app for communicating with a robot over Bluetooth, validating messages, and scoring results.</p><div class="tags"><span>Electron</span><span>Bluetooth</span></div><a class="card-link" href="https://github.com/harivikinesh/fpga-theme-grader-app" target="_blank" rel="noopener noreferrer">View project <span aria-hidden="true">↗</span></a></div>
+                    <div class="card-body"><p class="project-kind">DESKTOP APP</p><h3>FPGA theme app</h3><p>A desktop app for communicating with a robot over Bluetooth, validating messages, and scoring results.</p><div class="tags"><span>Electron</span><span>Bluetooth</span></div><a class="card-link" href="https://github.com/harivikinesh/fpga-theme-grader-app" target="_blank" rel="noopener noreferrer">View project <span aria-hidden="true"><svg class="symbol"><use href="#symbol-arrow"></use></svg></span></a></div>
                 </article>
                 <article class="project-card" data-category="other">
                     <div class="card-top"><span>SOFTWARE</span><span>22 /</span></div>
                     <div class="card-art"><img src="assets/web_dev.png" alt="Web development projects" loading="lazy" decoding="async"></div>
-                    <div class="card-body"><p class="project-kind">WEB DEVELOPMENT</p><h3>NotesFly &amp; Hand Cricket</h3><p>A MERN notes app and a small web game, built while learning full-stack development.</p><div class="tags"><span>MERN</span><span>Web</span></div><div class="card-links"><a class="card-link" href="https://github.com/harivikinesh/Notes-Fly.git" target="_blank" rel="noopener noreferrer">NotesFly ↗</a><a class="card-link" href="https://harivikinesh.github.io/Hand-Cricket/" target="_blank" rel="noopener noreferrer">Hand Cricket ↗</a></div></div>
+                    <div class="card-body"><p class="project-kind">WEB DEVELOPMENT</p><h3>NotesFly &amp; Hand Cricket</h3><p>A MERN notes app and a small web game, built while learning full-stack development.</p><div class="tags"><span>MERN</span><span>Web</span></div><div class="card-links"><a class="card-link" href="https://github.com/harivikinesh/Notes-Fly.git" target="_blank" rel="noopener noreferrer">NotesFly <span aria-hidden="true"><svg class="symbol"><use href="#symbol-arrow"></use></svg></span></a><a class="card-link" href="https://harivikinesh.github.io/Hand-Cricket/" target="_blank" rel="noopener noreferrer">Hand Cricket <span aria-hidden="true"><svg class="symbol"><use href="#symbol-arrow"></use></svg></span></a></div></div>
                 </article>
             </div>
-            <button class="show-more" type="button" aria-expanded="false" aria-controls="project-grid project-filters" hidden>Show more projects <span aria-hidden="true">↓</span></button>
+            <button class="show-more" type="button" aria-expanded="false" aria-controls="project-grid project-filters" hidden>Show more projects <span aria-hidden="true"><svg class="symbol"><use href="#symbol-down"></use></svg></span></button>
             <p class="project-disclaimer">Coursework summaries are included here; source materials and designs are shared only where appropriate.</p>
         </section>
 
         <section class="contact section" id="contact-section">
             <div class="container contact-inner">
                 <div><p class="eyebrow"><span class="section-number">04 /</span> LET'S CONNECT</p><h2>Have an idea?<br><em>Let's talk.</em></h2></div>
-                <div class="contact-copy"><p>Whether it's chip design, computer architecture, robotics, or something interesting in between, I'd love to hear from you.</p><a class="button button-light" href="mailto:harivikinesh@gmail.com">Say hello <span aria-hidden="true">↗</span></a></div>
+                <div class="contact-copy"><p>Whether it's chip design, computer architecture, robotics, or something interesting in between, I'd love to hear from you.</p><a class="button button-light" href="mailto:harivikinesh@gmail.com">Say hello <span aria-hidden="true"><svg class="symbol"><use href="#symbol-arrow"></use></svg></span></a></div>
             </div>
         </section>
     </main>
     <footer class="footer" id="footer-section">
-        <div class="container footer-inner"><span>© 2026 Hari Vikinesh</span><span>BUILT WITH CURIOSITY <span aria-hidden="true">✳</span></span><div><a href="https://www.linkedin.com/in/hari-viknesh/">LinkedIn ↗</a><a href="https://github.com/harivikinesh">GitHub ↗</a><a href="https://www.instagram.com/_hari_vikinesh_/">Instagram ↗</a></div></div>
+        <div class="container footer-inner"><span>© 2026 Hari Vikinesh</span><span>BUILT WITH CURIOSITY <span aria-hidden="true"><svg class="symbol"><use href="#symbol-asterisk"></use></svg></span></span><div><a href="https://www.linkedin.com/in/hari-viknesh/">LinkedIn <span aria-hidden="true"><svg class="symbol"><use href="#symbol-arrow"></use></svg></span></a><a href="https://github.com/harivikinesh">GitHub <span aria-hidden="true"><svg class="symbol"><use href="#symbol-arrow"></use></svg></span></a><a href="https://www.instagram.com/_hari_vikinesh_/">Instagram <span aria-hidden="true"><svg class="symbol"><use href="#symbol-arrow"></use></svg></span></a></div></div>
     </footer>
 </body>
 </html>

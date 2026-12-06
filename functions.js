@@ -44,7 +44,7 @@ function setTheme(theme) {
   document.documentElement.dataset.theme = theme;
   themeToggle.setAttribute("aria-pressed", String(dark));
   themeToggle.setAttribute("aria-label", dark ? "Switch to light mode" : "Switch to dark mode");
-  themeToggle.firstElementChild.textContent = dark ? "☀" : "☾";
+  themeToggle.querySelector("use").setAttribute("href", dark ? "#symbol-sun" : "#symbol-moon");
 }
 
 setTheme(savedTheme === "light" || savedTheme === "dark" ? savedTheme : systemTheme.matches ? "dark" : "light");
@@ -84,7 +84,7 @@ function updateProjects() {
   });
 
   showMore.setAttribute("aria-expanded", String(expanded));
-  showMore.textContent = expanded ? "Show fewer projects ↑" : "Show more projects ↓";
+  showMore.innerHTML = `${expanded ? "Show fewer projects" : "Show more projects"} <span aria-hidden="true"><svg class="symbol"><use href="#symbol-${expanded ? "up" : "down"}"></use></svg></span>`;
 }
 
 filterButtons.forEach((button) => {
